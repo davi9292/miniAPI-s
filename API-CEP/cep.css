@@ -1,0 +1,138 @@
+/* === Davi de Assis Fabricio - Estilo limpo e humano para API de CEP === */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #0d1117;
+  --card: #161b22;
+  --text: #e6edf3;
+  --text-muted: #8b949e;
+  --accent: #2563eb; /* azul forte, sem ser neon */
+  --border: #30363d;
+  --radius: 10px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* === Card principal === */
+#card-loc {
+  background: var(--card);
+  padding: 2rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  width: 340px;
+  transition: all 0.3s ease;
+}
+
+#card-loc:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* === Título === */
+#card-loc h1 {
+  color: var(--text);
+  font-size: 1.4rem;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+
+/* === Input === */
+#cep {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: #0e1218;
+  color: var(--text);
+  outline: none;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  transition: border 0.3s ease, background 0.3s ease;
+}
+
+#cep:focus {
+  border-color: var(--accent);
+  background: #11161d;
+}
+
+/* === Botão === */
+button {
+  width: 100%;
+  padding: 0.8rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background: #1e4edb;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* === Textos === */
+p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-top: 0.6rem;
+}
+
+#bairro, #logradouro, #localidade, #uf {
+  color: var(--text);
+  font-weight: 500;
+  margin-top: 0.2rem;
+  word-wrap: break-word;
+}
+
+/* === Animação suave na entrada === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#card-loc {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* === Responsividade === */
+@media (max-width: 400px) {
+  #card-loc {
+    width: 90%;
+    padding: 1.5rem;
+  }
+  #card-loc h1 {
+    font-size: 1.2rem;
+  }
+}

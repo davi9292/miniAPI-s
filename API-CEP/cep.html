@@ -1,0 +1,27 @@
+<!-- DAVI DE ASSIS FABRICIO - api de cep -->
+ <!DOCTYPE html>
+ <html lang="pt-br">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./cep.css">
+    <title>localização pelo cep</title>
+ </head>
+ <body>
+    <!-- MEU CEP PRA TESTES: 12247400 -->
+    <div id="card-loc">
+        <h1>Consulte seu CEP</h1>
+        <input type="text" id="cep" placeholder="Digite seu CEP">
+        <button onclick="buscarCEP()" >buscar</button>
+        <p>Bairro:</p>
+        <p id="bairro"></p>
+        <p>Logradouro:</p>
+        <p id="logradouro"></p>
+        <p>Localidade</p>
+        <p id="localidade"></p>
+        <p>UF:</p>
+        <p id="uf"></p>
+        <script src="./cep.js"></script>
+    </div>
+ </body>
+ </html>
